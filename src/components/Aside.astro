@@ -227,7 +227,7 @@ import Box from '@/components/Box.astro'
         }
       }
 
-      const badgeRes = await fetch(`https://badges.equicord.org/${userId}?seperated=true&capitalize=true&exclude=badgevault,discord`);
+      const badgeRes = await fetch(`https://gb.equicord.org/${userId}?seperated=true&capitalize=true&exclude=badgevault,discord`);
       if (badgeRes.ok) {
         const badgeData = await badgeRes.json();
         if (badgeData?.badges) {
