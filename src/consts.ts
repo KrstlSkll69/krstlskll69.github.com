@@ -252,6 +252,12 @@ export const Friends = [
 		alt: "Mudrhiod",
 		name: "Moodle",
 	},
+	{
+		url: "https://luqenov.pages.dev/",
+		img: "https://avatars.githubusercontent.com/u/83366426",
+		alt: "g",
+		name: "g",
+	},
 ];
 
 export function shuffle<T>(array: T[]): T[] {
