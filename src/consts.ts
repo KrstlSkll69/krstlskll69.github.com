@@ -139,18 +139,6 @@ export const Friends = [
 		name: "creations",
 	},
 	{
-		url: "https://alphexo.dev/",
-		img: "/assets/images/friends/753e891b-422b-405b-b8b1-4d167821f651.avif",
-		alt: "Alphexo",
-		name: "Alphexo",
-	},
-	{
-		url: "https://catboys.zip/",
-		img: "/assets/images/friends/784be1d3-8a78-4a9f-b308-7f372f22f8ce.avif",
-		alt: "ToastedPotato",
-		name: "Toast",
-	},
-	{
 		url: "https://tesk.page/",
 		img: "https://tesk.page/assets/logo-512x512.webp",
 		alt: "EvilSkeleton",
@@ -161,12 +149,6 @@ export const Friends = [
 		img: "/assets/images/friends/10e5f8de-3492-4723-acc4-462a4e3d6c2d.avif",
 		alt: "Zaynedrift",
 		name: "Zayne",
-	},
-	{
-		url: "https://shoritsu.xyz/",
-		img: "/assets/images/friends/d76c4c47-c83b-4844-a8a1-f491f22b66e6.avif",
-		alt: "Sho",
-		name: "Sho",
 	},
 	{
 		url: "https://nin0.dev/",
@@ -217,7 +199,7 @@ export const Friends = [
 		name: "vmohammad",
 	},
 	{
-		url: "https://cortex.rest/",
+		url: "https://e-z.bio/cortex",
 		img: "/assets/images/friends/3f8eabe6-5225-43b5-9ca4-f9066fd168f2.avif",
 		alt: "environment.",
 		name: "Cortex",
@@ -235,19 +217,13 @@ export const Friends = [
 		name: "SerStars",
 	},
 	{
-		url: "https://github.com/EepyElvyra",
-		img: "/assets/images/friends/c9c602d5-14b2-449f-b5d3-bfd4cc23ebbf.avif",
-		alt: "EepyElvyra",
-		name: "Elvyra",
-	},
-	{
 		url: "https://rushii.dev/",
 		img: "/assets/images/friends/a20cf785-fe1b-453f-b956-5303931b2add.avif",
 		alt: "Rushii",
 		name: "Rushii",
 	},
 	{
-		url: "https://mudaranrhiod.xyz/",
+		url: "https://rand.mudrhiod.me/",
 		img: "/assets/images/friends/b28b3673-32da-4871-933f-452f0c5c865e.avif",
 		alt: "Mudrhiod",
 		name: "Moodle",
