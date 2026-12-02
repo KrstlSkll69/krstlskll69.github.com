@@ -253,7 +253,7 @@ export const Friends = [
 		name: "Moodle",
 	},
 	{
-		url: "https://luqenov.pages.dev/",
+		url: "https://luqenov.dev/",
 		img: "https://avatars.githubusercontent.com/u/83366426",
 		alt: "g",
 		name: "g",
