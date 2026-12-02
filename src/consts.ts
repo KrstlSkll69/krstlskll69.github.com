@@ -206,7 +206,7 @@ export const Friends = [
 	},
 	{
 		url: "https://nurmarv.in/",
-		img: "/assets/images/friends/1406dbb3-8a79-42bc-be07-570edc7bdc6b.gif",
+		img: "/assets/images/friends/1406dbb3-8a79-42bc-be07-570edc7bdc6b.avif",
 		alt: "Marvin",
 		name: "Marvin",
 	},
