@@ -139,6 +139,12 @@ export const Friends = [
 		name: "creations",
 	},
 	{
+		url: "https://github.com/secp192k1",
+		img: "/assets/images/friends/alphexo.avif",
+		alt: "Alphexo",
+		name: "Alphexo",
+	},
+	{
 		url: "https://tesk.page/",
 		img: "https://tesk.page/assets/logo-512x512.webp",
 		alt: "EvilSkeleton",
