@@ -29,9 +29,11 @@ export interface Contribution {
 
 export interface Friend {
     url: string
-    img: string
+    img?: string
+    fallback?: string
     alt: string
     name: string
+    id?: string
 }
 
 export interface NavLink {

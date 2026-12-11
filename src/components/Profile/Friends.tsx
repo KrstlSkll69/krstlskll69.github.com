@@ -38,7 +38,7 @@ export default function Friends() {
                                 className="group flex flex-col items-center gap-1.5 rounded-xl p-1.5 text-center transition-colors hover:bg-zinc-200 dark:hover:bg-zinc-800"
                             >
                                 <img
-                                    src={friend.img}
+                                    src={friend.img ?? friend.fallback}
                                     alt={friend.alt}
                                     width={40}
                                     height={40}

@@ -9,7 +9,6 @@ import {
 import Bluesky from "@/components/Icons/Bluesky"
 import Discord from "@/components/Icons/Discord"
 import Github from "@/components/Icons/Github"
-import LastFM from "@/components/Icons/LastFM"
 import Letterboxd from "@/components/Icons/Letterboxd"
 import Steam from "@/components/Icons/Steam"
 import StoryGraph from "@/components/Icons/StoryGraph"
@@ -30,8 +29,6 @@ export const discordUserId = "929208515883569182"
 export const pfpFallback =
     "/assets/images/brand/7a394673-1c73-4099-8244-4d3c0f416cbd.png"
 export const githubUser = "KrstlSkll69"
-export const lastfmUser = "krystalskull_"
-export const lastfmApiKey = "ac7abdcfbbad42c788e072bbe43f1be6"
 export const steamId = "KrystalSkull69"
 export const defaultPronouns = "She/Her, It/Its"
 
@@ -79,11 +76,6 @@ export const socials: Social[] = [
         text: "GitHub",
         url: `https://github.com/${githubUser}`,
         icon: Github,
-    },
-    {
-        text: "Last.fm",
-        url: `https://www.last.fm/user/${lastfmUser}`,
-        icon: LastFM,
     },
     {
         text: "Steam",
@@ -329,6 +321,12 @@ export const friends: Friend[] = [
         img: "https://avatars.githubusercontent.com/u/83366426",
         alt: "g",
         name: "g",
+    },
+    {
+        url: "https://meolsei.com",
+        img: "https://gitlab.com/uploads/-/system/user/avatar/37771094/avatar.png",
+        alt: "meolsei",
+        name: "Mae",
     },
 ]
 

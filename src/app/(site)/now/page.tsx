@@ -4,7 +4,6 @@ import { createMetadata } from "@/lib/metadata"
 import Section from "@/components/Base/Section"
 import DiscordEmbed from "@/components/Layout/DiscordEmbed"
 import ActivityFeed from "@/components/Widgets/ActivityFeed"
-import ListeningSection from "@/components/Widgets/ListeningSection"
 import LiveRefresh from "@/components/Widgets/LiveRefresh"
 import SteamSection from "@/components/Widgets/SteamSection"
 
@@ -13,7 +12,7 @@ export const dynamic = "force-dynamic"
 export const metadata = createMetadata({
     title: "Now | KrystalSkull",
     description:
-        "What I'm up to right now: what I'm playing, listening to, and recent GitHub activity.",
+        "What I'm up to right now: what I'm playing and recent GitHub activity.",
     path: "/now",
 })
 
@@ -25,7 +24,6 @@ export default function Now() {
 
             <div className="flex flex-col gap-8">
                 <SteamSection />
-                <ListeningSection />
 
                 <Section icon={GitCommitHorizontal} title="Recent activity">
                     <ActivityFeed />
