@@ -1,34 +1,12 @@
-d9c83ce5-fe26-4dcb-adf0-fd4db68fe253
-c32c7e97-a2d7-424a-8a5c-dc8ff07c5f6c
-e30785d2-7602-413c-9f06-0bf246a89163
-
-.env
-
-.log
-
-.DS_Store
-
-# build output
-dist/
-
-# generated types
-.astro/
-
-# dependencies
 node_modules/
-
-# logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
-
-# environment variables
 .env
-.env.production
-
-# macOS-specific files
+.env*
 .DS_Store
-
-# jetbrains setting folder
 .idea/
+.next/
+next-env.d.ts
+tsconfig.tsbuildinfo

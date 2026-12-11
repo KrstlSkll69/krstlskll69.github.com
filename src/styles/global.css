@@ -1,17 +1,46 @@
-@import 'tailwindcss';
+@import "tailwindcss";
 
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
 
+@font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url("/assets/fonts/InterVariable.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Inter";
+    font-style: italic;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url("/assets/fonts/InterVariable-Italic.woff2") format("woff2");
+}
+
 @theme {
-    /* Fonts */
-    --font-sans: 'Inter', sans-serif;
+    --font-sans: "Inter", sans-serif;
+
+    --breakpoint-3xl: 120rem;
+}
+
+@media (min-width: 2560px) {
+    html {
+        font-size: 112.5%;
+    }
+}
+
+@media (min-width: 3200px) {
+    html {
+        font-size: 125%;
+    }
 }
 
 body {
-    @apply mx-auto max-w-6xl bg-zinc-200 text-white dark:bg-zinc-950;
+    @apply 3xl:max-w-[110rem] mx-auto max-w-6xl bg-zinc-200 text-white 2xl:max-w-[88rem] dark:bg-zinc-950;
 }
 
-iframe[id^='offen-vault'] {
+iframe[id^="offen-vault"] {
     position: fixed !important;
     z-index: 10000 !important;
     border: none !important;
@@ -22,7 +51,6 @@ iframe[id^='offen-vault'] {
     top: auto !important;
     left: auto !important;
     width: 380px !important;
-    /*height: 150px !important;*/
     overflow: hidden !important;
     clip-path: inset(8px 0px 0px 0px) !important;
 }
